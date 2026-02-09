@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="quote.css">
+    <link rel="icon"href="https://play-lh.googleusercontent.com/_Y43U3tR-49Mc1XIOSoHo-jGb-f1jV24Eg_U7pzSG4o__sj9nTV7RPuXIVlQ66aEtrA">
+</head>
+<body>
+    <header>
+        <h1>DAILY QUOTES</h1>
+    </header>
+
+    <!-- Category Selection -->
+    <div class="category-container">
+        <label for="categorySelect">Choose Category:</label>
+        <select id="categorySelect" onchange="filterQuotes()">
+            <option value="all">All</option>
+            <option value="Friendship">Friendship</option>
+            <option value="motivation">Motivation</option>
+            <option value="love">Love</option>
+            <option value="wisdom">Wisdom</option>
+            <option value="humor">Humor</option>
+            <option value="life">Life</option>
+        </select>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search quotes..." aria-label="Search quotes">
+        <button onclick="searchQuote()">🔍 Search</button>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙 Dark Mode</button>
+
+    <!-- Quote Box -->
+    <div id="quote-box" class="fade-in">
+        <p class="quote" id="quote">Your inspirational quote will appear here...</p>
+        <p class="source" id="author">- Author</p>
+    </div>
+
+    <!-- Button Controls -->
+    <div class="button-container">
+        <button id="prev-quote">⏮ Previous</button>
+        <button id="next-quote">Next ⏭</button>
+        <button id="save-quote">⭐ Save</button>
+        <button id="copy-quote">📋 Copy</button>
+        <button id="tweet-quote">🐦 Tweet</button>
+        <button id="add-quote" onclick="openModal()">➕ Add Quote</button>
+
+    </div>
+    <div id="spinner" class="spinner" style="display: none;"></div>
+    
+
+
+    <!-- Saved Quotes -->
+    <div id="favorites">
+        <h3>Saved Quotes</h3>
+        <ul id="saved-list"></ul>
+    </div>
+
+    <!-- Quote Adding Modal -->
+    <div id="quote-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Add a New Quote</h3>
+            <input type="text" id="newQuoteText" placeholder="Enter quote" />
+            <input type="text" id="newQuoteAuthor" placeholder="Enter author" />
+            <select id="newQuoteCategory">
+                <option value="motivation">Motivation</option>
+                <option value="love">Love</option>
+                <option value="wisdom">Wisdom</option>
+                <option value="humor">Humor</option>
+                <option value="life">Life</option>
+            </select>
+            <button onclick="addCustomQuote()">Add Quote</button>
+
+        </div>
+    </div>
+
+    <script src="quote.js"></script>
+</body>
+</html>

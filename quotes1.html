@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random quote Generator</title>
+    <link rel="icon"href="https://play-lh.googleusercontent.com/_Y43U3tR-49Mc1XIOSoHo-jGb-f1jV24Eg_U7pzSG4o__sj9nTV7RPuXIVlQ66aEtrA">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #89f7fe, #66a6ff);
+            animation: bgAnimation 8s ease-in-out infinite;
+            background-size: 200% 200%;
+        }
+        header {
+            background-color: rgba(51, 51, 51, 0.8);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            animation: slideDown 1s ease;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: rgba(85, 85, 85, 0.8);
+            animation: slideUp 1s ease;
+        }
+        nav a {
+            color: #fff;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: rgba(119, 119, 119, 0.8);
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+            animation: zoomIn 1s ease;
+        }
+        .featured-quote {
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #eee;
+            border-radius: 8px;
+            max-width: 600px;
+        }
+        .categories {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .category {
+            background-color: #555;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: background-color 0.3s;
+        }
+        .category:hover {
+            background-color: #777;
+        }
+        footer {
+            background-color: rgba(51, 51, 51, 0.8);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            animation: fadeIn 1.5s ease;
+        }
+        @keyframes bgAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Quote of the Day</h1>
+        <p>Discover and share your favorite quotes every day!</p>
+    </header>
+    <nav>
+        <a href="quotes1.html">Home</a>
+        <a href="quote.html">Quotes</a>
+        <a href="#">Categories</a>
+        <a href="#">Saved Quotes</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <h2>Inspire Your Day with Quotes</h2>
+        <div class="featured-quote">
+            <h3>Quote of the Day</h3>
+            <p>"The best way to predict the future is to invent it." — Alan Kay</p>
+        </div>
+        <p>Explore a wide variety of quotes from different categories. Save your favorites, share them with friends, and find your daily inspiration here!</p>
+    </main>
+    <footer>
+        <p>&copy; 2025 Quote of the Day. All rights reserved.</p>
+    </footer>
+</body>
+</html>

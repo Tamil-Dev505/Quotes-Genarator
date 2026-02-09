@@ -1,0 +1,271 @@
+/* General Page Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #e6aeae, #7979c8);
+    color: rgb(18, 19, 18);
+    text-align: center;
+    margin: 0;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+/* Quote Box Styling */
+#quote-box {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease;
+}
+/* Modal Styling */
+.modal {
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    max-width: 400px;
+}
+
+.close {
+    color: #333;
+    float: right;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #f00;
+}
+
+/* Style for the h1 tag */
+h1 {
+    font-family: 'Arial', sans-serif; 
+    color: #c13853;  
+    font-size: 3em; 
+    margin: 0; 
+    padding: 20px;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: linear-gradient(135deg, #941010, #02021d);
+    color: #f9f916;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    background: #542929;
+    color: rgb(25, 178, 239);
+    border-radius: 5px;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+#theme-toggle:hover {
+    background: #feb47b;
+    transform: scale(1.05);
+}
+/* Transition Effects */
+.fade-in {
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Quote Box */
+#quote-box {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    width: 50%;
+    max-width: 600px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+/* Search Box Styling */
+input[type="text"] {
+    padding: 8px;
+    margin-right: 5px;
+    margin: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+input[type="text"]:focus {
+    border-color: #ff7e5f;
+}
+/* Themed Categories */
+.motivation {
+    background-color: #ffdd57;
+    color: #333;
+}
+
+.love {
+    background-color: #ff6f61;
+    color: #fff;
+}
+
+.wisdom {
+    background-color: #8e44ad;
+    color: #fff;
+}
+
+.humor {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+.life {
+    background-color: #2ecc71;
+    color: #fff;
+}
+/* Quote Box Animation */
+.fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Button Hover Animation */
+button:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s;
+}
+
+/* Slide Effect */
+.slide-left {
+    animation: slideLeft 0.5s ease;
+}
+
+@keyframes slideLeft {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.slide-right {
+    animation: slideRight 0.5s ease;
+}
+
+@keyframes slideRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+
+
+
+/* Quote Text */
+.quote {
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(223, 8, 8, 0.3);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Author Text */
+.source {
+    font-size: 20px;
+    font-style: italic;
+    color: #f94707f7;
+    margin-top: 10px;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.category-container {
+    margin: 10px;
+    text-align: center;
+}
+
+.category-container select {
+    padding: 8px;
+    margin: 5px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #ff7e5f;
+    color: white;
+    transition: background 0.3s, transform 0.2s;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background: #0996ce;
+    transform: scale(1.05);
+}
+
+/* Disabled Button */
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* Saved Quotes Section */
+#favorites {
+    margin-top: 20px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    width: 50%;
+    max-width: 600px;
+    display: none;
+    transition: opacity 0.3s ease-in-out;
+}
+
+#favorites h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+#saved-list {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+}

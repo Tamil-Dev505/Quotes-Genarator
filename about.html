@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Quote of the Day</title>
+    <style>
+        /* ---------- Base Styles ---------- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9966, #ff5e62);
+            color: #fff;
+            text-align: center;
+            animation: fadeIn 1.2s ease-in-out;
+            font-size: 18px;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            padding: 40px 20px;
+            animation: slideDown 1s ease;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: auto;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h1, h2 {
+            color: #ffe4b5;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            animation: glow 2s infinite;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.8;
+            margin: 15px 0;
+        }
+
+        .highlight {
+            color: #ffdd57;
+            font-weight: bold;
+        }
+
+        ul {
+            text-align: left;
+            display: inline-block;
+            text-align: justify;
+            max-width: 700px;
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            background: rgba(255, 255, 255, 0.1);
+            margin: 10px 0;
+            padding: 12px 18px;
+            border-radius: 10px;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        ul li:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(8px);
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            color: #eee;
+            margin-top: 30px;
+            font-size: 16px;
+        }
+
+        /* ---------- Animations ---------- */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes glow {
+            0%, 100% { text-shadow: 0 0 10px #ffdd57, 0 0 20px #ff7e5f; }
+            50% { text-shadow: 0 0 20px #fff, 0 0 40px #feb47b; }
+        }
+
+        /* ---------- Responsive Design ---------- */
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+            header h1 {
+                font-size: 2.2em;
+            }
+            section {
+                padding: 30px 15px;
+            }
+            ul {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About us</h1>
+        <p>Inspiring lives, one quote at a time.</p>
+    </header>
+
+    <section id="who">
+        <h2>Who I Am</h2>
+        <p>Hello! I'm <span class="highlight">Tamil Arasan</span>, the creator of <strong>Quote of the Day</strong>. I believe that a single quote can change someone’s day—or even their life. My passion is to help people find inspiration through words that spark positivity and purpose.</p>
+        <p>This platform was created from my love for learning, motivation, and sharing wisdom that empowers others.</p>
+    </section>
+
+    <section id="why">
+        <h2>Why I Built This Platform</h2>
+        <p>In today’s busy world, many forget to pause and reflect. <strong>Quote of the Day</strong> provides that pause — a place to find meaningful quotes that speak directly to your heart.</p>
+        <p>My goal is to make inspiration accessible to everyone, every single day.</p>
+    </section>
+
+    <section id="advantages">
+        <h2>Advantages of Using Quote of the Day</h2>
+        <ul>
+            <li><span class="highlight">✨ Daily Motivation:</span> Get a fresh quote every morning to start your day with positivity.</li>
+            <li><span class="highlight">📚 Multiple Categories:</span> Explore friendship, love, success, and life quotes easily.</li>
+            <li><span class="highlight">💡 Easy to Use:</span> Enjoy a clean, user-friendly design with smooth navigation.</li>
+            <li><span class="highlight">❤️ Save & Share:</span> Bookmark your favorites or share them instantly with friends.</li>
+            <li><span class="highlight">🌐 Free & Accessible:</span> 100% free and works beautifully on any device.</li>
+        </ul>
+    </section>
+
+    <section id="vision">
+        <h2>My Vision</h2>
+        <p>I dream of building a global community where words heal, inspire, and unite people. Through <strong>Quote of the Day</strong>, I aim to spread positivity and remind everyone that a few kind words can change everything.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Quote of the Day | Created by Tamil Arasan</p>
+    </footer>
+
+    <script>
+        // Smooth reveal animation on scroll
+        const sections = document.querySelectorAll('section');
+        const revealOnScroll = () => {
+            sections.forEach(sec => {
+                const rect = sec.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    sec.classList.add('visible');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll();
+    </script>
+</body>
+</html>
